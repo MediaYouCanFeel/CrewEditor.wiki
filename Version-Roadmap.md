@@ -5,7 +5,6 @@ _Projects_
 * [Create Projects that have **titles**](../issues/2)
 * [View a list of all Projects, accessible from the Home Page](../issues/7)
 * [Edit Project titles](../issues/4)
-* Be able to share a Project with another user of the application
 * Aggregate all Scenes' "percentage complete" to get an overall "percentage complete"
 
 _Scenes_
@@ -21,6 +20,7 @@ _General_
 * Be able to embed YouTube videos
 
 _Projects_
+* Be able to share a Project with another user of the application
 * Be able to share a Project with anyone (email) - Be able to export a project
 * Be able to upload a script to a Project
 * Be able to create projects as "Series"
