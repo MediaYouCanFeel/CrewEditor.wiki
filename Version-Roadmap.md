@@ -5,14 +5,15 @@ _Projects_
 * [Create Projects that have **titles**](../issues/2)
 * [View a list of all Projects, accessible from the Home Page](../issues/7)
 * [Edit Project titles](../issues/4)
-* Aggregate all Scenes' "percentage complete" to get an overall "percentage complete"
+* [Aggregate all Scenes' "percentage complete" to get an overall "percentage complete"](../issues/14)
 
 _Scenes_
 * [Create Scenes within Projects with **Scene #**, **Location**, **Time**, and **Status**](../issues/3)
 * [View all Scenes associated with a Project from the Project's main page](../issues/6)
-* Update a Scene's status
-* Be able to add a workflow to a Scene ("Color Corrected", "Timeline Edited", etc.)
-* Based on status, display the "percentage complete" of each Scene
+* [Update a Scene's status](../issues/10)
+* [See each Scene's status from the Project's main page](../issues/11)
+* [Be able to add a workflow to a Scene ("Color Corrected", "Timeline Edited", etc.)](../issues/12)
+* [Based on status, display the "percentage complete" of each Scene](../issues/13)
 
 ## Future Versions
 _General_
