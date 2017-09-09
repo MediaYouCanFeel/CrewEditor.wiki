@@ -28,4 +28,4 @@
 
 ```Name : TEXT```
 
-```Steps : TEXT[]```
+```Steps : TEXT```
