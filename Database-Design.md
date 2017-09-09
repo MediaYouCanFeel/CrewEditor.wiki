@@ -26,6 +26,6 @@
 
 ```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
 
-```Name : Text```
+```Name : TEXT```
 
-```Steps : Text[]```
+```Steps : TEXT[]```
