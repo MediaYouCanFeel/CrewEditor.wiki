@@ -18,7 +18,9 @@
 
 ```Time : TEXT```
 
-```Status : TEXT```
+```Status : TEXT``` _Formatted as an array of boolean values mapping to each step of the corresponding workflow_
+
+```Workflow_Id : TEXT```
 
 ***
 
