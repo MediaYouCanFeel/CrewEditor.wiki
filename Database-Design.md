@@ -4,6 +4,8 @@
 
 ```Title : TEXT```
 
+***
+
 **Scenes**
 
 ```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
@@ -18,7 +20,10 @@
 
 ```Status : TEXT```
 
+***
+
 **Workflow**
+
 ```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
 
 ```Name : Text```
