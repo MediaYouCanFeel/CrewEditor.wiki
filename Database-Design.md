@@ -24,10 +24,18 @@
 
 ***
 
-**Workflow**
+**Workflows**
 
 ```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
 
 ```Name : TEXT```
 
-```Steps : TEXT```
+```Steps : TEXT```_Formatted as an array of Workflow Steps IDs_
+
+**Workflow Steps**
+
+```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
+
+```Name : TEXT```
+
+```Abbreviation : TEXT```_Short 2-3 characters to represent each step_
