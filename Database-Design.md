@@ -32,6 +32,8 @@
 
 ```Steps : TEXT```_Formatted as an array of Workflow Steps IDs_
 
+***
+
 **Workflow Steps**
 
 ```ID : INTEGER PRIMARY KEY AUTOINCREMENT```
