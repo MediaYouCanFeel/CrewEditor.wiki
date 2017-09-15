@@ -2,18 +2,18 @@ This is the version RoadMap for the EditTracker App! Listed below are all curren
 
 ## Version 1.0
 _Projects_
-* [Create Projects that have **titles**](../issues/2)
-* [View a list of all Projects, accessible from the Home Page](../issues/7)
-* [Edit Project titles](../issues/4)
-* [Aggregate all Scenes' "percentage complete" to get an overall "percentage complete"](../issues/14)
+* ~~[Create Projects that have **titles**](../issues/2)~~
+* ~~[View a list of all Projects, accessible from the Home Page](../issues/7)~~
+* ~~[Edit Project titles](../issues/4)~~
+* ~~[Aggregate all Scenes' "percentage complete" to get an overall "percentage complete"](../issues/14)~~
 
 _Scenes_
-* [Create Scenes within Projects with **Scene #**, **Location**, **Time**, and **Status**](../issues/3)
-* [View all Scenes associated with a Project from the Project's main page](../issues/6)
-* [Update a Scene's status](../issues/10)
-* [See each Scene's status from the Project's main page](../issues/11)
+* ~~[Create Scenes within Projects with **Scene #**, **Location**, **Time**, and **Status**](../issues/3)~~
+* ~~[View all Scenes associated with a Project from the Project's main page](../issues/6)~~
+* ~~[Update a Scene's status](../issues/10)~~
+* ~~[See each Scene's status from the Project's main page](../issues/11)~~
 * [Be able to add a workflow to a Scene ("Color Corrected", "Timeline Edited", etc.)](../issues/12)
-* [Based on status, display the "percentage complete" of each Scene](../issues/13)
+* ~~[Based on status, display the "percentage complete" of each Scene](../issues/13)~~
 
 ## Future Versions
 _General_
