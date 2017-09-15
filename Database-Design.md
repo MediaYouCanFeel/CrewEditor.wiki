@@ -4,6 +4,8 @@
 
 ```Title : TEXT```
 
+```Release_Date : TEXT```
+
 ***
 
 **Scenes**
