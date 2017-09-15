@@ -4,7 +4,7 @@
 
 ```Title : TEXT```
 
-```Release_Date : TEXT```
+```Release_Date : TEXT``` _Formatted as MM/dd/YYYY_
 
 ***
 
