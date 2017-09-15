@@ -23,7 +23,7 @@ _General_
 _Projects_
 * [Be able to share a Project with another user of the application](../issues/29)
 * [Be able to share a Project with anyone (email) - Be able to export a project](../issues/30)
-* [Be able to upload a script to a Project]](../issues/31)
+* [Be able to upload a script to a Project](../issues/31)
 * [Be able to create projects as "Series"](../issues/32)
 
 _Seasons_
